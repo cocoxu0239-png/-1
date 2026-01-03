@@ -1,0 +1,7 @@
+{
+  "name": "Dreamy Xmas - Interactive 3D Experience",
+  "description": "An immersive, gesture-controlled 3D Christmas experience featuring an interactive particle tree and real-time hand tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
